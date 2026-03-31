@@ -1,0 +1,6 @@
+Dependencies/include/
+Dependencies/lib/
+
+Task*/main
+Task*/main.obj
+Task*/main.exe
